@@ -1,6 +1,8 @@
 #Unity3D Programming
 
-Please read this wiki article if you want to help with programming. It's very important that our project doesn't get messy! If we don't pay attention to project organization, then progress will ground to a halt as adding new features will get harder and harder.
+So you want to help? Awesome! It's always possible to grab our project and try doing whatever you like. But following this advice will make your code much more useful to us!
+
+It's very important that our project doesn't get messy! If we don't pay attention to project organization, then progress will ground to a halt as adding new features will get harder and harder.
 
 ###Component design pattern
 
