@@ -19,3 +19,4 @@ You need to [create a new issue](https://github.com/osmosacademy/vr-campaign/iss
 ###Tips
 * If you want to catch someone's attention with a ticket, add them as an assignee. They'll get notifications about this ticket.
 * You should add a priority label to all tickets. If you don't know what priority to add, set it to "priority:low".
+* When a ticket is resolved, completed, or rejected, "close" it!
