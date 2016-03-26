@@ -13,9 +13,6 @@ Here you can find all information about what this project is, how to help, how t
 
 [Who is on the team?](team)
 
-###Media
-If you have screenshots or video footage of the game so far, [add it to this page](media).
-
 ###Resources
 I've tried to collect everything into this wiki and the issue tracker. But I may have missed some things. Here's everything else:
 
