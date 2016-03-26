@@ -2,6 +2,8 @@
 
 Here you can find all information about what this project is, how to help, how to suggest new features, who to contact, and where to find more resources. Feel free to add important information to this wiki.
 
+Ask to be invited to the [Osmos Academy Slack page](https://osmosacademy.slack.com) to chat about the project.
+
 ###FAQ
 [What is the goal of this project?](philosophy)
 
