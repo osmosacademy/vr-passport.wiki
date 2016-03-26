@@ -13,6 +13,8 @@ Feel free to ask to be invited to the [Osmos Academy Slack page](https://osmosac
 
 [How do I suggest new features and ideas?](issue_tracker)
 
+[How can I help as a programmer](help_programming)
+
 [How do I report a bug?](issue_tracker)
 
 [Who is on the team?](team)
