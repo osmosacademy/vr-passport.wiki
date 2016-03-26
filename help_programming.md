@@ -8,7 +8,7 @@ Unity naturally uses a programming paradigm called component based design. This 
 
 Lets say I want to make a script that makes the player [float to the surface](https://github.com/osmosacademy/vr-campaign/issues/30). So you write a script called FloatToSurface.cs, and test it in a scene called "float test1". It works great! Awesome!
 
-Now try this: delete every script in the unity project **except** FloatToSurface (and perhaps keep MouseLook too if you're using it, etc). Does your scene still work? If it does, that's excellent. That means your code is very encapsulated. Alternatively, it's also possible that you get a compile error, because your script requires other scripts. In this case, it really shouldn't require any other scripts.
+Now try this: delete every script in the unity project **except** FloatToSurface (and perhaps keep MouseLook too if you're using it, etc). Does your scene still work? If it does, that's excellent. That means your code is very encapsulated. Alternatively, it's also possible that you get a compile error, because your script requires other scripts. But in this case, it really shouldn't require other scripts.
 
 To make your float script, you shouldn't change unrelated pieces of code at all, like FishSchool or VisionTracker. Imagine sometime in the future someone wants to completely change how FishSchool works - they shouldn't have to worry about floating to the surface! It's unrelated.
 
