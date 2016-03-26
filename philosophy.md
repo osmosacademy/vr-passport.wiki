@@ -1,5 +1,5 @@
 #Philosophy
-We want to design a cool virtual reality experience for hospital kids.
+We want to design a cool virtual reality experience for kids in hospitals.
 
 ##Accessibility
 It's important to us that almost anyone can play this game. We are releasing everything under an open source license, and the game is designed to run on smart phone hardware and "Google Cardboard".
