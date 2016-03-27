@@ -9,7 +9,8 @@ Write your name here if you think people should contact you for certain things.
 |Samir|SamirSangani|Has used Unity since version 2. Has experience using it in simulations. Has VR experience, including user experience with older patients| advice, user experience and coding.|
 |Gabriel|gabgalvis|Sound editing and research.|Sounds assets and getting them into the github.|
 |Zander|zanderatjackrabbit|Modeling. Rigging. Animating. Coding. VR and mobile app development. |||
-|Geoff|geoffsalmon|Coding and embedded systems.|||
+|Geoff|geoffsalmon|Coding Java, Android and embedded systems.|||
+|Etienne|lifetheater57|Java programmer.|||
 ###Note
 
 I do not suggest putting your email address or phone number in this wiki, as it is publicly accessible and will get robot crawled.
