@@ -6,7 +6,7 @@ Write your name here if you think people should contact you for certain things.
 |---|---|---|---|---|
 |Stuart|zulban|programming, Unity3D|Programming, Unity3D project organization, animal movement, project management|monkeys|
 |Peter|peterwilkinson|programming, Unity3D, 3D models|Onboarding/Learning, task/team assignment, art direction/creative direction, problem solving, project scope and swiss-army-knife-like support||
-|Samir Sangani|SamirSangani|Has used Unity since version 2. Has experience using it in simulations. Has VR experience, including user experience with older patients| advice, user experience and coding.||
+|Samir|SamirSangani|Has used Unity since version 2. Has experience using it in simulations. Has VR experience, including user experience with older patients| advice, user experience and coding.||
 
 ###Note
 
