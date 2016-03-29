@@ -4,6 +4,9 @@ So you want to help? Awesome! It's always possible to grab our project and try d
 
 It's very important that our project doesn't get messy! If we don't pay attention to project organization, then progress will ground to a halt as adding new features will get harder and harder.
 
+###Unity Settings
+When you open the project in Unity, you need to set "visible meta files" and asset serialization to "force text". To do this, select Edit, Project Settings, Editor, and changes the settings on the right.
+
 ###Component design pattern
 
 Unity naturally uses a programming paradigm called component based design. This means that all our code is very "encapsulated". What does this mean?
