@@ -4,7 +4,7 @@ Here you can find all information about what this project is, how to help, how t
 
 Feel free to ask to be invited to the [Osmos Academy Slack page](https://osmosacademy.slack.com) to chat about the project.
 
-![](http://i.imgur.com/p8dtjRm.png)
+![](https://i.imgur.com/ze6Yq5L.png)
 
 ###FAQ
 [What is the goal of this project?](philosophy)
